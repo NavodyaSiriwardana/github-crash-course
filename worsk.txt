@@ -1,0 +1,14 @@
+<p>
+        Learn more about Git in the
+        <a href="https://git-scm.com/book/en/v2">official docs</a> or
+        <a href="https://acad.link/git">our course</a>.
+      </p>
+
+
+h1 {
+  color: #e8d4b2;
+}
+
+a {
+  color: #fee389;
+}
